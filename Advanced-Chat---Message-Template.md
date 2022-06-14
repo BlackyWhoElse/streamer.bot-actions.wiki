@@ -3,7 +3,7 @@ Inside the index.hmtl you can find a template for messages. If you want to custo
 | Variable         | Example               | Description                               |
 | ---------------- | --------------------- | ----------------------------------------- |
 | avatar           | <img src="..."\>      | Userprofile image 300x300                 |
-| classes          | msg animate__animated | Classes used by message wrapper           |
+| classes          | msg animate__animated subscriber | Classes used by message wrapper           |
 | color            | #B33B19               | Username color                            |
 | displayName      | Blackywersonst        | Username that will be displayed in chat   |
 | message          | I'm a Message         | Message text                              |
