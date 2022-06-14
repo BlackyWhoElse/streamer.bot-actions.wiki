@@ -15,6 +15,8 @@ Inside the index.hmtl you can find a template for messages. If you want to custo
 
 ### Default Template
 
+![Message Example](https://i.imgur.com/lxdTTeF.png)
+
 ```html
 <template id="message">
     <li id="{{msgId}}" class="{{classes}}">
