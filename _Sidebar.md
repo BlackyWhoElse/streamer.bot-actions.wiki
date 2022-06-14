@@ -10,7 +10,9 @@
 ## 🧩 Widgets
 - [Predictions](https://github.com/BlackyWhoElse/streamer.bot-actions/tree/main/widget/prediction)
 - [Polls](https://github.com/BlackyWhoElse/streamer.bot-actions/tree/main/widget/poll)
-- [Advanced Chat](https://github.com/BlackyWhoElse/streamer.bot-actions/tree/main/widget/chat)
+- [Advanced Chat](https://github.com/BlackyWhoElse/streamer.bot-actions/wiki/Advanced-Chat)
+  - Customize
+  - Message Template
 - Random Clips
 - Shoutout
 - [Countdown](https://github.com/BlackyWhoElse/streamer.bot-actions/tree/main/widget/countdown)
