@@ -44,3 +44,31 @@ Note: If you want to use other animations check [here](https://animate.style/)
 | hidedelay     | 0            | Delay in ms when the message should be removed |
 | hideAnimation | fadeOut      |                                                |
 | showAnimation | bounceInLeft |                                                |
+
+### **CSS**
+You can change the appearance of this widget via the '**Custom CSS**' Field inside the '**Browser Source**'. Just copy and paste this CSS there and make your adjustment.
+
+For an easier time customizing your widget open index.html inside a browser and press F12 to open up the Developer console.
+
+```css
+:root {
+    --avatar-size: 80px;
+    --avatar-gap-right:1rem;
+
+    --message-padding:1rem;
+    --message-gap-bottom:1rem;
+    --message-background-color: #18181b;
+
+    --badge-size:15px;
+    --badge-spacing:2px;
+
+    --emote-size:15px;
+
+    --font-color: #fff;
+    --font-size: 16px;
+    --font-family: 'Roboto', sans-serif;
+    
+    --time-size: 12px;
+    --time-align: right;
+}
+```
