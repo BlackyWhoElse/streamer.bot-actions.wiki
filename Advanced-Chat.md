@@ -10,3 +10,37 @@ TlM0RR+LCAAAAAAABAB1VNtyokAQfd+q/QfK58VCkGzIm5JIJIkbbyAueZibgAyX5aKSVP59Z2AtUTdU
     - If that is not possible match the port in js/settings.json
 ### OBS
 - Add index.html as a '**Browser Source**' and set the width and height to your liking.
+
+## 🎨 Customize
+
+### **Settings**
+
+A settings file found inside the js folder. This can be used to alter animations and core settings.
+
+Note: If you want to use other animations check [here](https://animate.style/)
+
+```json
+{
+    "websocketURL": "ws://localhost:8080/",
+    "blacklist": {
+        "user": [
+            "Nightbot"
+        ],
+        "words:": []
+    },
+    "animations": {
+        "animation" : true,
+        "hidedelay": 0, 
+        "hideAnimation": "fadeOut",
+        "showAnimation": "bounceInLeft"
+    },
+    "template": "message"
+}
+```
+
+| Variable      | Default      | Description                                    |
+| ------------- | ------------ | ---------------------------------------------- |
+| animation     | true         |                                                |
+| hidedelay     | 0            | Delay in ms when the message should be removed |
+| hideAnimation | fadeOut      |                                                |
+| showAnimation | bounceInLeft |                                                |
