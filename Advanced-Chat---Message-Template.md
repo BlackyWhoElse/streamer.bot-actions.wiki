@@ -13,6 +13,8 @@ Inside the index.hmtl you can find a template for messages. If you want to custo
 | userId           | 27638012              | User id provided by twitch                |
 | time             | 19:36                 | Time when the message was send            |
 
+### Default Template
+
 ```html
 <template id="message">
     <li id="{{msgId}}" class="{{classes}}">
