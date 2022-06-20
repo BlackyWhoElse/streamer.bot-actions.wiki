@@ -1,6 +1,6 @@
-## ⬇️ Install
-### Streamer.Bot
-**Actions**  (optional)
+# ⬇️ Install
+## Streamer.Bot
+### Actions  (optional)
 **Widget - Advanced Chat**
 - Clear Chat
 
@@ -15,9 +15,9 @@ TlM0RR+LCAAAAAAABACdVV1zojoYvt+Z/Q8erw8OAn6wd0orq916qlWQHnsRklekBsLhQ0t3+t9PAnUF
 ### OBS
 - Add index.html as a '**Browser Source**' and set the width and height to your liking.
 
-## 🎨 Customize
+# 🎨 Customize
 
-### **Settings**
+## **Settings**
 
 A settings object can be found in script.js. This can be used to alter animations and core settings.
 
@@ -49,7 +49,7 @@ var settings = {
 | hideAnimation | fadeOut      |                                                |
 | showAnimation | bounceInLeft |                                                |
 
-### **CSS**
+## **CSS**
 You can change the appearance of this widget via the '**Custom CSS**' Field inside the '**Browser Source**'. Just copy and paste this CSS there and make your adjustment.
 
 For an easier time customizing your widget open index.html inside a browser and press F12 to open up the Developer console.
@@ -92,7 +92,7 @@ Inside the index.hmtl you can find a template for messages. If you want to custo
 | userId           | 27638012              | User id provided by twitch                |
 | time             | 19:36                 | Time when the message was send            |
 
-### Default Template
+## Default Template
 
 ![Message Example](https://i.imgur.com/lxdTTeF.png)
 
