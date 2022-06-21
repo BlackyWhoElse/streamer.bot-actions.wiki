@@ -17,7 +17,18 @@ How to Use?
 
 
 # Actions  
+**Chat Commands**
+- Cooldown Notice
 
+**Polls**
+- Create Polls (Template)
+
+**Predictions**
+- Create Prediciton (Template)
+
+**Streamer.Bot Demos**
+- Send Clip link to Chat
+- Send Clip to Discord
 # Commands  
 
 # Terms of use
