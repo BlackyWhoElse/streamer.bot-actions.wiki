@@ -3,7 +3,7 @@
 ![example](https://user-images.githubusercontent.com/2930941/174580322-9a0a92e9-d516-4188-a77b-b77b31646bd5.png)
 
 
-# ⬇️ Install
+# Install
 ## OBS
 - Add index.html to OBS as Browser Source
 - Add Show and Hide Transition to your Source
@@ -15,7 +15,7 @@ Streamerbot Import String coming soon
 - Make sure that Streamer Bot is running while using it and Websocket Server is running on port 8080
   - If it is not possible to run port 8080 switch the port in script.js
 
-# 🎨 Customize
+# Customize
 You can change the appearance of this widget via the '**Custom CSS**' Field inside the '**Browser Source**'. Just copy and paste this CSS there and make your adjustment.
 
 For an easier time customizing your widget open index.html inside a browser and press F12 to open up the Developer console.
