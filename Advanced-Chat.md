@@ -1,4 +1,7 @@
-# ⬇️ Install
+#  Install
+## OBS
+- Add index.html as a '**Browser Source**' and set the width and height to your liking.
+
 ## Streamer.Bot
 ### Actions  (optional)
 **Widget - Advanced Chat**
@@ -11,9 +14,6 @@ TlM0RR+LCAAAAAAABACdVV1zojoYvt+Z/Q8erw8OAn6wd0orq916qlWQHnsRklekBsLhQ0t3+t9PAnUF
 - This Widget requiers Streamer.Bot 0.18+
 - Start Websocket Server under 8080
     - If that is not possible match the port in js/script.js
-
-## OBS
-- Add index.html as a '**Browser Source**' and set the width and height to your liking.
 
 # 🎨 Customize
 
