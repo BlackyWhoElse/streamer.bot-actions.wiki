@@ -29,7 +29,6 @@ How to Use?
 **Streamer.Bot Demos**
 - Send Clip link to Chat
 - Send Clip to Discord
-# Commands  
 
 # Terms of use
 Please be so kind and give me credit or let me know if you implement these overlays or widgets.
