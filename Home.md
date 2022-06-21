@@ -8,13 +8,17 @@
 </p>
 
 How to Use?
-
 - [Predictions](https://github.com/BlackyWhoElse/streamer.bot-actions/wiki/Predictions)
 - [Polls](https://github.com/BlackyWhoElse/streamer.bot-actions/wiki/poll)
 - [Advanced Chat](https://github.com/BlackyWhoElse/streamer.bot-actions/wiki/Advanced-Chat)
 - Random Clips
 - Shoutout
 - [Countdown](https://github.com/BlackyWhoElse/streamer.bot-actions/wiki/countdown)
+
+
+# Actions  
+
+# Commands  
 
 # Terms of use
 Please be so kind and give me credit or let me know if you implement these overlays or widgets.
