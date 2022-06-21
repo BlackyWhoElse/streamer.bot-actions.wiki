@@ -7,6 +7,8 @@
     Easy 'Plug and Play' overlay widgets. Just drag the index.html into your OBS Preview and you are good to go. There are some additional steps for some of the widgets. Check out the ReadMe inside the folders or check the wiki below. 
 </p>
 
+How to Use?
+
 - [Predictions](https://github.com/BlackyWhoElse/streamer.bot-actions/wiki/Predictions)
 - [Polls](https://github.com/BlackyWhoElse/streamer.bot-actions/wiki/poll)
 - [Advanced Chat](https://github.com/BlackyWhoElse/streamer.bot-actions/wiki/Advanced-Chat)
