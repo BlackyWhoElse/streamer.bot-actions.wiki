@@ -13,6 +13,7 @@ How to Use?
 - [Advanced Chat](https://github.com/BlackyWhoElse/streamer.bot-actions/wiki/Advanced-Chat)
 - Random Clips
 - Shoutout
+- [Todo list](https://github.com/BlackyWhoElse/streamer.bot-actions/wiki/Todo-List)
 - [Countdown](https://github.com/BlackyWhoElse/streamer.bot-actions/wiki/countdown)
 
 
