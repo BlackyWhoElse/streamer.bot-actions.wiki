@@ -1,4 +1,5 @@
 
+## Chat Commands
 | Command       | Input               | Description |
 |---------------|---------------------|-------------|
 | **Todo List** |                     |             |
