@@ -3,10 +3,11 @@
   <img width="600" height="338" src="https://user-images.githubusercontent.com/2930941/175527378-c20e7abc-c4bb-42a5-bb55-cf8ec97173a7.gif">
 </p>
 
-The Advance Chat widget is THE way to go if you want an easy-to-set-up chat overlay but also, want the freedom to add content to messages or even alter the theme or structure.
+The Advance Chat widget is THE way to go if you want an easy-to-set-up chat overlay but also, like the freedom to add content to messages or even alter the theme or structure.
 
 It includes:
 - Twitch and Youtube Messages support
+- Profile images for every message (cached)
 - Easy to alter CSS variables which can be pasted into the browser source to theme your widget.
 - In and out animations [animate.css](https://animate.style/)
 - It can differentiate between subscriber and viewer
