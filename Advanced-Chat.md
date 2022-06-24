@@ -2,7 +2,7 @@
 <img src="https://user-images.githubusercontent.com/2930941/175527378-c20e7abc-c4bb-42a5-bb55-cf8ec97173a7.gif">
 
 
-The Advance Chat widget is THE way to go if you want an easy to setup chat overlay but also want the freedom to add content to messages or even alter the theme or structure.
+The Advance Chat widget is THE way to go if you want an easy-to-set-up chat overlay but also, want the freedom to add content to messages or even alter the theme or structure.
 
 It includes:
 - Twitch and Youtube Messages support
