@@ -1,4 +1,20 @@
-![Preview](https://user-images.githubusercontent.com/2930941/175527378-c20e7abc-c4bb-42a5-bb55-cf8ec97173a7.gif)
+# Preview
+<img src="https://user-images.githubusercontent.com/2930941/175527378-c20e7abc-c4bb-42a5-bb55-cf8ec97173a7.gif">
+
+
+The Advance Chat widget is THE way to go if you want an easy to setup chat overlay but also want the freedom to add content to messages or even alter the theme or structure.
+
+It includes:
+- Twitch and Youtube Messages support
+- Easy to alter CSS variables which can be pasted into the browser source to theme your widget.
+- In and out animations [animate.css](https://animate.style/)
+- It can differentiate between subscriber and viewer
+- Will change emotes sizes if the message only consists of emotes.
+- Can clear the overlay completely with an action
+- Messages deleted via a mod in chat will be deleted in overlay as well
+- Blacklist for users and words
+- Easy to alter settings 
+
 
 #  Install
 ## OBS
