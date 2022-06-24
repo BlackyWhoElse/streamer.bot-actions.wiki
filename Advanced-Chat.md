@@ -1,4 +1,4 @@
-![ezgif-3-de29e2a7e9](https://user-images.githubusercontent.com/2930941/175527378-c20e7abc-c4bb-42a5-bb55-cf8ec97173a7.gif)
+![Preview](https://user-images.githubusercontent.com/2930941/175527378-c20e7abc-c4bb-42a5-bb55-cf8ec97173a7.gif)
 
 #  Install
 ## OBS
