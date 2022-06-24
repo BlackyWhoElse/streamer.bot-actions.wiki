@@ -13,7 +13,7 @@ It includes:
 - Can clear the overlay completely with an action
 - Messages deleted via a mod in chat will be deleted in overlay as well
 - Blacklist for users and words
-- Easy to alter settings 
+- Easy to alter settings
 
 
 #  How to use
@@ -62,16 +62,16 @@ var settings = {
 };
 ```
 
-| Variable      | Default      | Description                                    |
-| ------------- | ------------ | ---------------------------------------------- |
-| websocketURL| true         |                                                |
-| debug| true         |                                                |
-| blacklist user| true         |                                                |
-| blacklist words   | true         |                                                |
-| animation     | true         |                                                |
-| hidedelay     | 0            | Delay in ms when the message should be removed |
-| hideAnimation | fadeOut      |                                                |
-| showAnimation | bounceInLeft |                                                |
+| Variable        | Default                       | Description                                                                                                                |
+|-----------------|-------------------------------|----------------------------------------------------------------------------------------------------------------------------|
+| websocketURL    | ws://localhost:8080/          | The url to your streamer.bot instance. If you run streamer bot out of the box on the same pc you dont have to change that. |
+| debug           | false                         | This is for styling and debuging only. if true it will endlessly add a message to your chat overlay.                       |
+| blacklist user  | ["Nightbot","Jarwiswersonst"] | A list of users who will not be displayed in the chatbox.                                                                  |
+| blacklist words | []                            | A list of words who will not be displayed in the chatbox.                                                                  |
+| animation       | true                          | Use animations for message.                                                                                                |
+| hidedelay       | 0                             | Delay in ms when the message should be hidden. (if 0 the message will stay for ever)                                       |
+| hideAnimation   | fadeOut                       | Animation name to hide a message                                                                                           |
+| showAnimation   | bounceInLeft                  | Animation name to show a message                                                                                           |
 
 ### **CSS**
 You can change the appearance of this widget via the '**Custom CSS**' Field inside the '**Browser Source**'. Just copy and paste this CSS there and make your adjustment.
@@ -95,7 +95,7 @@ For an easier time customizing your widget open index.html inside a browser and 
     --font-color: #fff;
     --font-size: 16px;
     --font-family: 'Roboto', sans-serif;
-    
+
     --time-size: 12px;
     --time-align: right;
 }
@@ -103,18 +103,18 @@ For an easier time customizing your widget open index.html inside a browser and 
 
 Inside the index.hmtl you can find a template for messages. If you want to customise your template you can use the following variables inside the template.
 
-| Variable         | Example               | Description                               |
-| ---------------- | --------------------- | ----------------------------------------- |
-| avatar           | <img src="..."\>      | Userprofile image 300x300                 |
+| Variable         | Example                          | Description                               |
+|------------------|----------------------------------|-------------------------------------------|
+| avatar           | <img src="..."\>                 | Userprofile image 300x300                 |
 | classes          | msg animate__animated subscriber | Classes used by message wrapper           |
-| color            | #B33B19               | Username color                            |
-| displayName      | Blackywersonst        | Username that will be displayed in chat   |
-| message          | I'm a Message         | Message text                              |
-| monthsSubscribed | 57                    | How long the user is subed to the channel |
-| msgId            | MessageID             | Message id provided by twitch             |
-| role             | 4                     | Role of the user provided by Streamer.bot |
-| userId           | 27638012              | User id provided by twitch                |
-| time             | 19:36                 | Time when the message was send            |
+| color            | #B33B19                          | Username color                            |
+| displayName      | Blackywersonst                   | Username that will be displayed in chat   |
+| message          | I'm a Message                    | Message text                              |
+| monthsSubscribed | 57                               | How long the user is subed to the channel |
+| msgId            | MessageID                        | Message id provided by twitch             |
+| role             | 4                                | Role of the user provided by Streamer.bot |
+| userId           | 27638012                         | User id provided by twitch                |
+| time             | 19:36                            | Time when the message was send            |
 
 ### Default Template
 
