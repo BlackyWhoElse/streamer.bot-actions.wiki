@@ -107,7 +107,7 @@ For an easier time customizing your widget open index.html inside a browser and 
 
 ![Message Example](https://i.imgur.com/lxdTTeF.png)
 
-Inside the index.hmtl you can find a template for messages.  
+Inside the index.hmtl you can find a template for messages.
 If you want to customise your template you can use the following variables inside the template.
 
 ```html
@@ -127,15 +127,15 @@ If you want to customise your template you can use the following variables insid
 ```
 
 
-| Variable         | Example                          | Description                               |
-|------------------|----------------------------------|-------------------------------------------|
-| avatar           | <img src="..."\>                 | Userprofile image 300x300                 |
-| classes          | msg animate__animated subscriber | Classes used by message wrapper           |
-| color            | #B33B19                          | Username color                            |
-| displayName      | Blackywersonst                   | Username that will be displayed in chat   |
-| message          | I'm a Message                    | Message text                              |
-| monthsSubscribed | 57                               | How long the user is subed to the channel |
-| msgId            | MessageID                        | Message id provided by twitch             |
-| role             | 4                                | Role of the user provided by Streamer.bot |
-| userId           | 27638012                         | User id provided by twitch                |
-| time             | 19:36                            | Time when the message was send            |
+| Variable         | Example                          | Description                                                                                                       |
+|------------------|----------------------------------|-------------------------------------------------------------------------------------------------------------------|
+| avatar           | <img src="..."\>                 | Userprofile image 300x300                                                                                         |
+| classes          | msg animate__animated subscriber | Classes used by message wrapper                                                                                   |
+| color            | #B33B19                          | Username color                                                                                                    |
+| displayName      | Blackywersonst                   | Username that will be displayed in chat                                                                           |
+| message          | I'm a Message                    | Message text                                                                                                      |
+| monthsSubscribed | 57                               | How long the user is subed to the channel                                                                         |
+| msgId            | MessageID                        | (**Important**) Message id provided by twitch - If removed the widget will nolonger be able to delete single messages |
+| role             | 4                                | Role of the user provided by Streamer.bot                                                                         |
+| userId           | 27638012                         | User id provided by twitch                                                                                        |
+| time             | 19:36                            | Time when the message was send                                                                                    |
