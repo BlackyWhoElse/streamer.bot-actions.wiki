@@ -16,9 +16,10 @@ It includes:
 - Easy to alter settings 
 
 
-#  Install
+#  How to use
 ## OBS
 - Add index.html as a '**Browser Source**' and set the width and height to your liking.
+- (optional) If you want to change any CSS variables you can copy-paste the CSS into the browser source directly.
 
 ## Streamer.Bot
 ### Actions  (optional)
