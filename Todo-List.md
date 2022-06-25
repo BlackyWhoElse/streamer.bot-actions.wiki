@@ -24,7 +24,7 @@ TlM0RR+LCAAAAAAABADtWFtT20YYfc9M/oPrmbxlmdVdykwfjABjE9xgGxtc5WEvn4TC6lJdbJwM/70r
 | **Todo List** |                     |             |
 | !list create  | Lorem ipsum dolor   |             |
 | !list delete  | 1                   |             |
-| !list list    |                     |             |
+| !list all    |                     |             |
 | !list edit  |                     |             |
 | !list load    | 1                   |             |
 | **Todo Item** |                     |             |
