@@ -18,14 +18,14 @@ How to Use?
 
 
 # Actions  
-**Chat Commands**
+- [Streamlabels](https://github.com/BlackyWhoElse/streamer.bot-actions/wiki/Streamlables)
+
+**Chat - Global**
 - Cooldown Notice
 
-**Polls**
-- Create Polls (Template)
-
-**Predictions**
-- Create Prediciton (Template)
+**Twitch - Templates**
+- Create Polls
+- Create Prediction
 
 **Streamer.Bot Demos**
 - Send Clip link to Chat
