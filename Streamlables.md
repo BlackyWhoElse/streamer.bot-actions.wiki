@@ -3,10 +3,10 @@
 Stream labels is a way to display events in real time. Interactions of your viewers like follows, subs  and bits are stored and can be used to set goals.
 
 
-Commands:
+Commands:  
 Types : follow,bits,subs
-!goal {type} set
-!goal {type} reset
+- !goal {type} set
+- !goal {type} reset
 
 # Labels
 ### Goals
