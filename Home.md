@@ -17,7 +17,8 @@ How to Use?
 - [Countdown](https://github.com/BlackyWhoElse/streamer.bot-actions/wiki/countdown)
 
 
-# Actions  
+# Actions   
+**General**
 - [Streamlabels](https://github.com/BlackyWhoElse/streamer.bot-actions/wiki/Streamlables)
 
 **Chat - Global**
