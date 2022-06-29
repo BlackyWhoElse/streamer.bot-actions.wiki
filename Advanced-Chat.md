@@ -59,13 +59,17 @@ var settings = {
         "hideAnimation": "fadeOut",
         "showAnimation": "bounceInLeft"
     },
-    "defaultChatColor": "#fff",
-    "template": "message"
+    "YouTube": {
+        "defaultChatColor": "#f20000",
+    },
+    "Twitch": {
+        "defaultChatColor": "#9147ff",
+    },
 };
 ```
 
 | Variable        | Default                       | Description                                                                                                                |
-|-----------------|-------------------------------|----------------------------------------------------------------------------------------------------------------------------|
+| --------------- | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
 | websocketURL    | ws://localhost:8080/          | The url to your streamer.bot instance. If you run streamer bot out of the box on the same pc you dont have to change that. |
 | debug           | false                         | This is for styling and debuging only. if true it will endlessly add a message to your chat overlay.                       |
 | blacklist user  | ["Nightbot","Jarwiswersonst"] | A list of users who will not be displayed in the chatbox.                                                                  |
@@ -82,17 +86,21 @@ For an easier time customizing your widget open index.html inside a browser and 
 
 ```css
 :root {
-    --avatar-size: 80px;
-    --avatar-gap-right:1rem;
+    /** Left: row Right: row-reverse */
+    --chat-align: row;
 
-    --message-padding:1rem;
-    --message-gap-bottom:1rem;
+    --avatar-size: 80px;
+    --avatar-gap: 16px;
+
+    --message-padding: 16px;
+    --message-gap-bottom: 16px;
     --message-background-color: #18181b;
 
-    --badge-size:15px;
-    --badge-spacing:2px;
+    --badge-size: 15px;
+    --badge-spacing: 2px;
 
-    --emote-size:15px;
+    --emote-size: 16px;
+    --emote-only-size: 32px;
 
     --font-color: #fff;
     --font-size: 16px;
@@ -111,7 +119,7 @@ Inside the index.hmtl you can find a template for messages.
 If you want to customise your template you can use the following variables inside the template.
 
 ```html
-<template id="message">
+<template id="message_twitch">
     <li id="{{msgId}}" class="{{classes}}" style="--userColor:{{color}}">
         <div class="avatar">
             {{avatar}}
@@ -123,19 +131,33 @@ If you want to customise your template you can use the following variables insid
             <div class="time">{{time}}</div>
         </div>
     </li>
-  </template>
+</template>
+
+<template id="message_youtube">
+    <li id="{{eventId}}" class="{{classes}}" style="--userColor:{{color}}">
+        <div class="avatar">
+            {{avatar}}
+        </div>
+        <div class="message ">
+            <span class="name">{{displayName}}</span>
+            <div class="content">{{message}}</div>
+            <div class="time">{{time}}</div>
+        </div>
+    </li>
+</template>
 ```
 
 
-| Variable         | Example                          | Description                                                                                                       |
-|------------------|----------------------------------|-------------------------------------------------------------------------------------------------------------------|
-| avatar           | <img src="..."\>                 | Userprofile image 300x300                                                                                         |
-| classes          | msg animate__animated subscriber | Classes used by message wrapper                                                                                   |
-| color            | #B33B19                          | Username color                                                                                                    |
-| displayName      | Blackywersonst                   | Username that will be displayed in chat                                                                           |
-| message          | I'm a Message                    | Message text                                                                                                      |
-| monthsSubscribed | 57                               | How long the user is subed to the channel                                                                         |
-| msgId            | MessageID                        | (**Important**) Message id provided by twitch - If removed the widget will nolonger be able to delete single messages |
-| role             | 4                                | Role of the user provided by Streamer.bot                                                                         |
-| userId           | 27638012                         | User id provided by twitch                                                                                        |
-| time             | 19:36                            | Time when the message was send                                                                                    |
+| Variable         | Example                                                | Platform | Description                                                                           |
+| ---------------- | ------------------------------------------------------ | -------- | ------------------------------------------------------------------------------------- |
+| avatar           | <img src="..."\>                                       | General  | Userprofile image 300x300                                                             |
+| classes          | msg animate__animated subscriber                       | Twitch   | Classes used by message wrapper                                                       |
+| classes          | msg animate__animated owner moderator sponsor verified | Youtube  | Classes used by message wrapper                                                       |
+| color            | #B33B19                                                | General  | Username color. If no color is provided it will use the predefiend color in script.js |
+| displayName      | Blackywersonst                                         | General  | Username that will be displayed in chat                                               |
+| message          | I'm a Message                                          | General  | Message text                                                                          |
+| monthsSubscribed | 57                                                     | Twitch   | How long the user is subed to the channel                                             |
+| msgId            | MessageID                                              | General  |                                                                                       |
+| role             | 4                                                      | General  | Role of the user provided by Streamer.bot                                             |
+| userId           | 27638012                                               | General  | User id provided by twitch/Youtube                                                    |
+| time             | 19:36                                                  | General  | Time when the message was send                                                        |
