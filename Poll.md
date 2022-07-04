@@ -1,3 +1,10 @@
+# Preview 
+From 2 Choices
+![1v1-Poll](https://user-images.githubusercontent.com/2930941/177127308-ca4646cc-6107-4769-bc00-295898278d81.png)
+Up to 5 Choices
+![5-choices-poll](https://user-images.githubusercontent.com/2930941/177155388-f3027da5-1fc0-4cd9-9749-a90a4cbe36ad.png)
+
+
 # ⬇️ Install
 ## OBS
 - Add index.html to OBS as Browser Source
@@ -22,6 +29,7 @@ For an easier time customizing your widget open index.html inside a browser and 
     --background-color: #0e0e10;
     --timer-color: #9146FF;
     --timer-background: #1f1f23;
+
     --choice-1-color: #4ca3ff;
     --choice-2-color: #f763ed;
     --choice-3-color: #f7c863;
