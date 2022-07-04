@@ -1,9 +1,11 @@
-### Preview
+# Preview
+![prediction](https://user-images.githubusercontent.com/2930941/177168691-6292de1c-6e30-4e6a-bb19-f135f0ea6ab8.png)
 
-![example](https://user-images.githubusercontent.com/2930941/174580322-9a0a92e9-d516-4188-a77b-b77b31646bd5.png)
+## Top Winners
+![topWinners](https://user-images.githubusercontent.com/2930941/177167655-db1e6eb3-cfc9-440d-9cd9-16e7499ed7e0.png)
+The number of top winners can be altered via the settings variable inside the script.js
 
-
-# Install
+# How to use
 ## OBS
 - Add index.html to OBS as Browser Source
 - Add Show and Hide Transition to your Source
@@ -21,6 +23,7 @@ You can change the appearance of this widget via the '**Custom CSS**' Field insi
 For an easier time customizing your widget open index.html inside a browser and press F12 to open up the Developer console.
 
 ```css
+
 :root {
     :root {
     --background-color: #0e0e10;
