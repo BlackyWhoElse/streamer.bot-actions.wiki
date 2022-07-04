@@ -3,9 +3,15 @@ From 2 Choices
 ![1v1-Poll](https://user-images.githubusercontent.com/2930941/177127308-ca4646cc-6107-4769-bc00-295898278d81.png)
 Up to 5 Choices
 ![5-choices-poll](https://user-images.githubusercontent.com/2930941/177155388-f3027da5-1fc0-4cd9-9749-a90a4cbe36ad.png)
+This poll widget is all you need to display polls on your stream. Easy to customize and alter. 
 
+It includes:
+- 2 Choice layout for yes or no answers
+- Supports up to 5 choices
+- Shows the winning choice with a little animation
+- Easy to alter style
 
-# ⬇️ Install
+# How to use
 ## OBS
 - Add index.html to OBS as Browser Source
 - Add Show and Hide Transition to your Source
