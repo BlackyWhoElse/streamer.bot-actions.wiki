@@ -1,7 +1,7 @@
 # Preview
 ![prediction](https://user-images.githubusercontent.com/2930941/177168691-6292de1c-6e30-4e6a-bb19-f135f0ea6ab8.png)
 
-## Top Winners
+**Top Winners**
 ![topWinners](https://user-images.githubusercontent.com/2930941/177167655-db1e6eb3-cfc9-440d-9cd9-16e7499ed7e0.png)
 The number of top winners can be altered via the settings variable inside the script.js
 
