@@ -1,4 +1,6 @@
-# ⬇️ Install
+# Preview
+
+# How to use
 ## OBS
 - Add index.html to OBS as Browser Source
 - Add Show and Hide Transition to your Source
