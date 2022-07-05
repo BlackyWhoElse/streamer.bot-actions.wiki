@@ -1,4 +1,6 @@
-# Install
+# Preview
+![Todo](https://user-images.githubusercontent.com/2930941/177177259-3fed6a86-c9e3-49bc-bdc7-56f72341e309.png)
+# How to use
 ## OBS
 - Add index.html as a 'Browser Source' and set the width and height to your liking.
 ## Streamer.Bot
