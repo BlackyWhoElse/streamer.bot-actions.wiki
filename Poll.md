@@ -27,16 +27,48 @@ TlM0RR+LCAAAAAAABADlVblu3DAQ7QPkHwjVZkCKIim5M4wcZRAgSBG4IDmjtQDqiI61F8b+e0gJC2sP
 
 
 # 🎨 Customize
+
+## Settings
+A settings object can be found in script.js. This can be used to alter animations and core settings.
+
+```js
+var settings = {
+    websocketURL: "ws://localhost:8080/",
+    text: {
+        "stringDefaultTitle": `There is no Prediction running right now!`,
+        "stringSummery": `So far nobody has voteted yet`,
+        "stringResults": `These are the biggest winners of this prediction`,
+    },
+    animations: {
+        clearDelay: 0,
+        showWinnersTime: 10000,
+    },
+    showWinners: true,
+    winnerAmount: 3,
+};
+
+```
+| Variable                   | Default                | Description |
+| -------------------------- | ---------------------- | ----------- |
+| websocketURL               | "ws://localhost:8080/" |             |
+| text                       | []                     |             |
+| animations.clearDelay      | 0                      |             |
+| animations.showWinnersTime | 10000                  |             |
+
+
+## CSS
 You can change the appearance of this widget via the '**Custom CSS**' Field inside the '**Browser Source**'. Just copy and paste this CSS there and make your adjustment.
 
 For an easier time customizing your widget open index.html inside a browser and press F12 to open up the Developer console.
 
 ```css
 :root {
+    /* Top - flex-start  Bottom - flex-end */
+    --widget-grow-position: flex-start;
     --background-color: #0e0e10;
     --timer-color: #9146FF;
     --timer-background: #1f1f23;
-
+    --font-family: 'Roboto', sans-serif;
     --choice-1-color: #4ca3ff;
     --choice-2-color: #f763ed;
     --choice-3-color: #f7c863;
@@ -47,7 +79,7 @@ For an easier time customizing your widget open index.html inside a browser and 
     --choice-8-color: #f7ed63;
     --choice-9-color: #6392f7;
     --choice-10-color: #f76363;
-    --choice-winner: #20961c;
+    --choice-winner-color: #20961c;
     --choice-background: #18181b;
 }
 ```
