@@ -23,44 +23,6 @@ You can change the appearance of this widget via the '**Custom CSS**' Field insi
 
 For an easier time customizing your widget open index.html inside a browser and press F12 to open up the Developer console.
 
-<html><body>
-<!--StartFragment--><h3><strong>Settings</strong>
-</h3>
-<p>A settings object can be found in script.js. This can be used to alter animations and core settings.</p>
-<p>Note: If you want to use other animations check <a href="https://animate.style/" rel="nofollow">here</a></p>
-<div class="highlight highlight-source-js notranslate position-relative overflow-auto"><pre><span class="pl-k">var</span> <span class="pl-s1">settings</span> <span class="pl-c1">=</span> <span class="pl-kos">{</span>
-    <span class="pl-s">"websocketURL"</span>: <span class="pl-s">"ws://localhost:8080/"</span><span class="pl-kos">,</span>
-    <span class="pl-s">"debug"</span>: <span class="pl-c1">false</span><span class="pl-kos">,</span>
-    <span class="pl-s">"blacklist"</span>: <span class="pl-kos">{</span>
-        <span class="pl-s">"user"</span>: <span class="pl-kos">[</span><span class="pl-s">"Nightbot"</span><span class="pl-kos">,</span><span class="pl-kos">]</span><span class="pl-kos">,</span>
-        <span class="pl-s">"words"</span>: <span class="pl-kos">[</span><span class="pl-kos">]</span>
-    <span class="pl-kos">}</span><span class="pl-kos">,</span>
-    <span class="pl-s">"animations"</span>: <span class="pl-kos">{</span>
-        <span class="pl-s">"animation"</span>: <span class="pl-c1">true</span><span class="pl-kos">,</span>
-        <span class="pl-s">"hidedelay"</span>: <span class="pl-c1">0</span><span class="pl-kos">,</span>
-        <span class="pl-s">"hideAnimation"</span>: <span class="pl-s">"fadeOut"</span><span class="pl-kos">,</span>
-        <span class="pl-s">"showAnimation"</span>: <span class="pl-s">"bounceInLeft"</span>
-    <span class="pl-kos">}</span><span class="pl-kos">,</span>
-    <span class="pl-s">"YouTube"</span>: <span class="pl-kos">{</span>
-        <span class="pl-s">"defaultChatColor"</span>: <span class="pl-s">"#f20000"</span><span class="pl-kos">,</span>
-    <span class="pl-kos">}</span><span class="pl-kos">,</span>
-    <span class="pl-s">"Twitch"</span>: <span class="pl-kos">{</span>
-        <span class="pl-s">"defaultChatColor"</span>: <span class="pl-s">"#9147ff"</span><span class="pl-kos">,</span>
-    <span class="pl-kos">}</span><span class="pl-kos">,</span>
-<span class="pl-kos">}</span><span class="pl-kos">;</span></pre></div>
-
-
-| Variable        | Default                       | Description                                                                                                                |
-| --------------- | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| websocketURL    | ws://localhost:8080/          | The url to your streamer.bot instance. If you run streamer bot out of the box on the same pc you dont have to change that. |
-| debug           | false                         | This is for styling and debuging only. if true it will endlessly add a message to your chat overlay.                       |
-| blacklist user  | ["Nightbot","Jarwiswersonst"] | A list of users who will not be displayed in the chatbox.                                                                  |
-| blacklist words | []                            | A list of words who will not be displayed in the chatbox.                                                                  |
-| animation       | true                          | Use animations for message.                                                                                                |
-| hidedelay       | 0                             | Delay in ms when the message should be hidden. (if 0 the message will stay for ever)                                       |
-| hideAnimation   | fadeOut                       | Animation name to hide a message                                                                                           |
-| showAnimation   | bounceInLeft                  | Animation name to show a message                                                                                           |
-
 ## Settings
 
 A settings object can be found in script.js. This can be used to alter animations and core settings.
@@ -69,24 +31,18 @@ Note: If you want to use other animations check [here](https://animate.style/)
 
 ```js
 var settings = {
-    "websocketURL": "ws://localhost:8080/",
-    "debug": false,
-    "blacklist": {
-        "user": ["Nightbot",],
-        "words": []
+    websocketURL: "ws://localhost:8080/",
+    text: {
+        "stringDefaultTitle": `There is no Prediction running right now!`,
+        "stringSummery": `So far nobody has voteted yet`,
+        "stringResults": `These are the biggest winners of this prediction`,
     },
-    "animations": {
-        "animation": true,
-        "hidedelay": 0,
-        "hideAnimation": "fadeOut",
-        "showAnimation": "bounceInLeft"
+    animations: {
+        clearDelay: 0,
+        showWinnersTime: 10000,
     },
-    "YouTube": {
-        "defaultChatColor": "#f20000",
-    },
-    "Twitch": {
-        "defaultChatColor": "#9147ff",
-    },
+    showWinners: true,
+    winnerAmount: 3,
 };
 
 ```
