@@ -35,16 +35,12 @@ A settings object can be found in script.js. This can be used to alter animation
 var settings = {
     websocketURL: "ws://localhost:8080/",
     text: {
-        "stringDefaultTitle": `There is no Prediction running right now!`,
-        "stringSummery": `So far nobody has voteted yet`,
-        "stringResults": `These are the biggest winners of this prediction`,
+        "stringDefaultTitle": `There is no poll running right now`,
     },
     animations: {
-        clearDelay: 0,
-        showWinnersTime: 10000,
+        showWinnerTime: 15000,
+        hideLoosers: true,
     },
-    showWinners: true,
-    winnerAmount: 3,
 };
 
 ```
@@ -52,7 +48,7 @@ var settings = {
 | -------------------------- | ---------------------- | ----------- |
 | websocketURL               | "ws://localhost:8080/" |             |
 | text                       | []                     |             |
-| animations.clearDelay      | 0                      |             |
+| animations.hideLoosers     | 0                      |             |
 | animations.showWinnersTime | 10000                  |             |
 
 
