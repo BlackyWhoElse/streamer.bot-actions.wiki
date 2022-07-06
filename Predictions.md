@@ -43,13 +43,14 @@ var settings = {
 };
 
 ```
-| Variable                   | Default                | Description |
-| -------------------------- | ---------------------- | ----------- |
-| websocketURL               | "ws://localhost:8080/" |             |
-| text                       | []                     |             |
-| animations.clearDelay      | 0                      |             |
-| animations.showWinnersTime | 10000                  |             |
-
+| Variable                   | Default                | Description                                                                                   |
+| -------------------------- | ---------------------- | --------------------------------------------------------------------------------------------- |
+| websocketURL               | "ws://localhost:8080/" |                                                                                               |
+| text                       | []                     |                                                                                               |
+| animations.clearDelay      | 0                      | If showWinners is false this will be the delay till the predication is cleared                |
+| animations.showWinnersTime | 10000                  | How long the winners should be shown ( This has the match the delay in "Resolved Prediction") |
+| showWinners                | true                   | Show the biggest winners of the prediction                                                    |
+| winnerAmount               | 3                      | The amount of winner to be shown                                                              |
 ## CSS
 
 You can change the appearance of this widget via the '**Custom CSS**' Field inside the '**Browser Source**'. Just copy and paste this CSS there and make your adjustment.
