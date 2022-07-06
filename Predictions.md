@@ -46,16 +46,12 @@ var settings = {
 };
 
 ```
-| Variable                                     | Default                       | Description                                                                                                                |
-| -------------------------------------------- | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| websocketURL                                 | ws://localhost:8080/          | The url to your streamer.bot instance. If you run streamer bot out of the box on the same pc you dont have to change that. |
-| debug                                        | false                         | This is for styling and debuging only. if true it will endlessly add a message to your chat overlay.                       |
-| blacklist user                               | ["Nightbot","Jarwiswersonst"] | A list of users who will not be displayed in the chatbox.                                                                  |
-| blacklist words                              | []                            | A list of words who will not be displayed in the chatbox.                                                                  |
-| animation 	true 	Use animations for message. |
-| hidedelay                                    | 0                             | Delay in ms when the message should be hidden. (if 0 the message will stay for ever)                                       |
-| hideAnimation                                | fadeOut                       | Animation name to hide a message                                                                                           |
-| showAnimation                                | bounceInLeft                  | Animation name to show a message                                                                                           |
+| Variable                   | Default                | Description |
+| -------------------------- | ---------------------- | ----------- |
+| websocketURL               | "ws://localhost:8080/" |             |
+| text                       | []                     |             |
+| animations.clearDelay      | 0                      |             |
+| animations.showWinnersTime | 10000                  |             |
 
 ## CSS
 
