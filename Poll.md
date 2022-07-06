@@ -1,8 +1,9 @@
 # Preview 
 From 2 Choices
-![1v1-Poll](https://user-images.githubusercontent.com/2930941/177127308-ca4646cc-6107-4769-bc00-295898278d81.png)
+![1v1-Poll](https://user-images.githubusercontent.com/2930941/177127308-ca4646cc-6107-4769-bc00-295898278d81.png)  
+
 Up to 5 Choices
-![5-choices-poll](https://user-images.githubusercontent.com/2930941/177155388-f3027da5-1fc0-4cd9-9749-a90a4cbe36ad.png)
+![5-choices-poll](https://user-images.githubusercontent.com/2930941/177155388-f3027da5-1fc0-4cd9-9749-a90a4cbe36ad.png)  
 This poll widget is all you need to display polls on your stream. Easy to customize and alter. 
 
 It includes:
@@ -18,6 +19,9 @@ It includes:
 
 ## Streamer.Bot (optional)
 These actions are just placeholders and will not add any function out of the box. They are only for convenience so you don't have to create your own. All logic is working independently and these are only for additional actions like playing sound or showing poll. 
+
+**Note**: If you plan to show and hide the Browser source keep in mind that you have to match the showWinnerTime so it doesn't look bad.
+
 ```
 TlM0RR+LCAAAAAAABADlVblu3DAQ7QPkHwjVZkCKIim5M4wcZRAgSBG4IDmjtQDqiI61F8b+e0gJC2sPp3SxqSjOezMcvnmgXj5+ICTZYj9UbZPckvRmDjSmxrBLkmVr3BjgIUR+xz0hL8sSoAoiT2RcGWSCMs4YzVxmqc1zRQW6QkibFVzLpdac9GfCKdZvJu9fo9gY6zHWG/sJV/Fn5yfAL31bf6uGse13gVIaP6w4h4bv27rzOCKQ7633qyM3fTt1kfGrgg2OhJ4SjH8yu+HH1JwX700DbX03i3COurZxU99jM55jZ8IdiTdTtsbPWiR3AGR8rAYytmFF8nkbSpK3LrQSv5DSKeY45SmzNMtNGcSXkhrNtBOpUk6mJ4lPWG0eY7/sEztGxl0XuwljLI6Bg4BHM/vX3JYOG8DneM5rdH/4fDjV6Ws8YhbrYS2v96YbEFboAu5vLpvRmQKMTAVNnQ5mNGCpYUVJi2BQxkCoHMX7mLFHc01WvHidlfBlIbhWmFGpZBCeo6ImtUCdyB2zwJlh/H8yonUp5rnQtEiDBzODOc1doSkrUQV1NGgH72LEnx1ckxEvX2clPHAAwZWgLj4DGQ8/Jqt0SRE5VzYX4WWEqzRiXBbm4qZVakir6zC0A3//F+n2Tfr7BwAA
 ```
