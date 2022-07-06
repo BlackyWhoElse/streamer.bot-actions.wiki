@@ -4,6 +4,7 @@ From 2 Choices
 
 Up to 5 Choices
 ![5-choices-poll](https://user-images.githubusercontent.com/2930941/177155388-f3027da5-1fc0-4cd9-9749-a90a4cbe36ad.png)  
+
 This poll widget is all you need to display polls on your stream. Easy to customize and alter. 
 
 It includes:
