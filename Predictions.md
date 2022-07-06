@@ -19,15 +19,9 @@ TlM0RR+LCAAAAAAABADlVUuL1EAQvgv+h5DzlvS7095EUA8eZEE8iId+VMZgHmMeszss89/tJITJzCxe
   - If it is not possible to run port 8080 switch the port in script.js
 
 # Customize
-You can change the appearance of this widget via the '**Custom CSS**' Field inside the '**Browser Source**'. Just copy and paste this CSS there and make your adjustment.
-
-For an easier time customizing your widget open index.html inside a browser and press F12 to open up the Developer console.
 
 ## Settings
-
 A settings object can be found in script.js. This can be used to alter animations and core settings.
-
-Note: If you want to use other animations check [here](https://animate.style/)
 
 ```js
 var settings = {
@@ -54,6 +48,10 @@ var settings = {
 | animations.showWinnersTime | 10000                  |             |
 
 ## CSS
+
+You can change the appearance of this widget via the '**Custom CSS**' Field inside the '**Browser Source**'. Just copy and paste this CSS there and make your adjustment.
+
+For an easier time customizing your widget open index.html inside a browser and press F12 to open up the Developer console.
 
 ```css
 
