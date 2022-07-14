@@ -12,6 +12,8 @@ It includes:
 - Supports up to 5 choices
 - Shows the winning choice with a little animation
 - Easy to alter style
+- An noVotes class if no votes were casted
+
 
 # How to use
 ## OBS
@@ -81,6 +83,7 @@ For an easier time customizing your widget open index.html inside a browser and 
     --choice-9-color: #6392f7;
     --choice-10-color: #f76363;
     --choice-winner-color: #20961c;
+    --choice-no-votes-color: #d6452c;
     --choice-background: #18181b;
 }
 ```
