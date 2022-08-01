@@ -1,4 +1,3 @@
-# Themeing your own design
 > ⚠ This is work in progress and is not implemented in any release yet ⚠
 
 
