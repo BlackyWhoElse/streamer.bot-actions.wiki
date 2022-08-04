@@ -48,7 +48,7 @@ TlM0RR+LCAAAAAAABACdVV1zojoYvt+Z/Q8erw8OAn6wd0orq916qlWQHnsRklekBsLhQ0t3+t9PAnUF
 
 ### **Settings**
 
-A settings object can be found in script.js. This can be used to alter animations and core settings.
+A settings object can be found in index.html. This can be used to alter animations and core settings.
 
 Note: If you want to use other animations check [here](https://animate.style/)
 
@@ -56,6 +56,7 @@ Note: If you want to use other animations check [here](https://animate.style/)
 var settings = {
     "websocketURL": "ws://localhost:8080/",
     "debug": false,
+    "template": "default",
     "blacklist": {
         "user": ["Nightbot",],
         "words": []
@@ -79,6 +80,7 @@ var settings = {
 | --------------- | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
 | websocketURL    | ws://localhost:8080/          | The url to your streamer.bot instance. If you run streamer bot out of the box on the same pc you dont have to change that. |
 | debug           | false                         | This is for styling and debuging only. if true it will endlessly add a message to your chat overlay.                       |
+| theme           | default                       | This sets which theme your chat widget will use. Select an existing theme or create your own.                              |
 | blacklist user  | ["Nightbot","Jarwiswersonst"] | A list of users who will not be displayed in the chatbox.                                                                  |
 | blacklist words | []                            | A list of words who will not be displayed in the chatbox.                                                                  |
 | animation       | true                          | Use animations for message.                                                                                                |
@@ -91,39 +93,37 @@ You can change the appearance of this widget via the '**Custom CSS**' Field insi
 
 For an easier time customizing your widget open index.html inside a browser and press F12 to open up the Developer console.
 
+
+#### Default Example
 ```css
 :root {
     /** Left: row Right: row-reverse */
     --chat-align: row;
-
     --avatar-size: 80px;
     --avatar-gap: 16px;
-
     --message-padding: 16px;
     --message-gap-bottom: 16px;
     --message-background-color: #18181b;
-
     --badge-size: 15px;
     --badge-spacing: 2px;
-
     --emote-size: 16px;
     --emote-only-size: 32px;
-
     --font-color: #fff;
     --font-size: 16px;
     --font-family: 'Roboto', sans-serif;
-
     --time-size: 12px;
     --time-align: right;
 }
 ```
 
 ### Message Template
-
+#### Default Exam
 ![Message Example](https://i.imgur.com/lxdTTeF.png)
 
-Inside the index.hmtl you can find a template for messages.
-If you want to customise your template you can use the following variables inside the template.
+Inside the the theme folder you can find the template.hmtl.  
+This file will define the structure of your message.   
+To create your own just copy one theme and pasted it with your theme name as folder name.  
+If you want to customise your template you can use the following variables inside the template.  
 
 ```html
 <template id="message_twitch">
