@@ -18,6 +18,7 @@ It includes:
 - Messages deleted via a mod in chat will be deleted in overlay as well
 - Blacklist for users and words
 - Easy to alter settings
+- Theming System with predefined themes already ready to go. (Default, Clean, Ticker)
 
 
 #  How to use
