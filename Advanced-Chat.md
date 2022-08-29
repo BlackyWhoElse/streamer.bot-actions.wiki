@@ -7,8 +7,6 @@ The Advance Chat widget is THE way to go if you want an easy-to-set-up chat over
 
 It includes:
 - Twitch and Youtube Messages support
-    > - Youtube support is currently under development. (In Testing)
-    > - You will only get messages from youtube if you are live and the livestream is public.
 - Profile images for every message (cached)
 - Easy to alter CSS variables which can be pasted into the browser source to theme your widget.
 - In and out animations [animate.css](https://animate.style/)
@@ -40,10 +38,6 @@ TlM0RR+LCAAAAAAABACdVV1zojoYvt+Z/Q8erw8OAn6wd0orq916qlWQHnsRklekBsLhQ0t3+t9PAnUF
 - Start Websocket Server under 8080
     - If that is not possible match the port in js/script.js
 
-
-# Note
-- Youtube support is currently under development.
-- You will only get messages from youtube if you are live and the livestream is public.
 
 # 🎨 Customize
 
