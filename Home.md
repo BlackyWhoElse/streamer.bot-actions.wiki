@@ -6,6 +6,7 @@
 <p align="center">
     Easy 'Plug and Play' overlay widgets. Just drag the index.html into your OBS Preview and you are good to go. There are some additional steps for some of the widgets. Check out the ReadMe inside the folders or check the wiki below. 
 </p>
+
 - [Predictions](https://github.com/BlackyWhoElse/streamer.bot-actions/wiki/Predictions)
 - [Polls](https://github.com/BlackyWhoElse/streamer.bot-actions/wiki/poll)
 - [Advanced Chat](https://github.com/BlackyWhoElse/streamer.bot-actions/wiki/Advanced-Chat)
@@ -15,6 +16,10 @@
 - [Countdown](https://github.com/BlackyWhoElse/streamer.bot-actions/wiki/countdown)
 
 # Games
+<p align="center">
+   Little minigames for breaks and waiting time in lobbys. They take little time and can be controlled via chat. Some minigames can run without the streamer doing anything. 
+</p>
+
 - [Who's that Pokemon](https://github.com/BlackyWhoElse/streamer.bot-actions/wiki/Who's-that-pokemon%3F)
 - [Streaming Steampede](https://github.com/BlackyWhoElse/streamer.bot-actions/wiki)
 
