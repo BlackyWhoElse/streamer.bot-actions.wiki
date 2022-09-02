@@ -30,6 +30,7 @@ TlM0RR+LCAAAAAAABADlW9ty4ki2fZ+I+QfGEfXWWZEXpVI5T8dgG0NVUW2wwTD0Q94EKguJAckuPNF/
 | Variable                  | Default                                   | Description                                                           |
 | ------------------------- | ----------------------------------------- | --------------------------------------------------------------------- |
 | websocketURL              | "ws://localhost:8080/"                    | The URL to your streamer.bot ws server                                |
+| mode| direct | Switch between diffrent gamemodes direct,poll,auto       |
 | showChoices               | true                                      | Will show 4 choices on screen so it's easier to guess correctly       |
 | language                  | en                                        | Select one of the languages in the comment for name displaying   1-12 |
 | pokemon.from              | 1                                         | Select pokemons form pokeid X                                         |
