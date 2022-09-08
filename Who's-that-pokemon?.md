@@ -1,5 +1,6 @@
 # Preview
-[Example coming soon]
+
+https://user-images.githubusercontent.com/2930941/189083786-9e6b7be7-4393-48af-a735-95defe336321.mp4
 
 The cult classic ad time game from Pokemon is now in your stream. Let your viewers play this awesome minigame against each other in chat or together by voting on a poll.
 
