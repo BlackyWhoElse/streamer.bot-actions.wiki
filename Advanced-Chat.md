@@ -112,7 +112,7 @@ For an easier time customizing your widget open index.html inside a browser and 
 ```
 
 ### Message Template
-#### Default Exam
+#### Default Example
 ![Message Example](https://i.imgur.com/lxdTTeF.png)
 
 Inside the the theme folder you can find the template.hmtl.  
