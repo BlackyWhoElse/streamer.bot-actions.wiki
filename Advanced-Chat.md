@@ -186,7 +186,8 @@ Here is a list of themes that can be used out of the box. You can use the defaul
 |---------------|-----------------|
 | hideAnimation | "bounceOutLeft" |
 | showAnimation | "bounceInRight" |
-### cleancleanBildschirmfoto am 2022-09-20 um 14 44 37](https://user-images.githubusercontent.com/2930941/191260952-94a11dae-b3b8-487a-8909-2442d3415061.png)
+### clean
+![clean](https://user-images.githubusercontent.com/2930941/191260952-94a11dae-b3b8-487a-8909-2442d3415061.png)
 | Variable      | Example |
 |---------------|---------|
 | hideAnimation | ""      |
