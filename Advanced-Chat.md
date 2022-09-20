@@ -165,43 +165,52 @@ If you want to customise your template you can use the following variables insid
 | time             | 19:36                                                  | General  | Time when the message was send                                                        |
 
 ## Themes
-Here is a list of themes that can be usesd out of the box. You can use the default settings inside index.html but we recomend some changes depending on the theme.
+Here is a list of themes that can be used out of the box. You can use the default settings inside index.html but we recommend some changes depending on the theme.
+
+
 ### box
+![box](https://user-images.githubusercontent.com/2930941/191259798-356b5226-71c2-4616-bc49-2812fbbe714d.png)
 | Variable      | Example |
 |---------------|---------|
 | hideAnimation | ""      |
 | showAnimation | ""      |
 ### bubble
+![bubble](https://user-images.githubusercontent.com/2930941/191260033-0234d5be-7363-4671-ba27-aec6bba54a7a.png)
 | Variable      | Example         |
 |---------------|-----------------|
 | hideAnimation | "bounceOutLeft" |
 | showAnimation | "bounceInLeft"  |
 ### bubble_ticker
+![bubble_ticker](https://user-images.githubusercontent.com/2930941/191260572-95c4dbd4-1fff-417f-beb4-15357cb893e7.png)
 | Variable      | Example         |
 |---------------|-----------------|
 | hideAnimation | "bounceOutLeft" |
 | showAnimation | "bounceInRight" |
-### clean
+### cleancleanBildschirmfoto am 2022-09-20 um 14 44 37](https://user-images.githubusercontent.com/2930941/191260952-94a11dae-b3b8-487a-8909-2442d3415061.png)
 | Variable      | Example |
 |---------------|---------|
 | hideAnimation | ""      |
 | showAnimation | ""      |
 ### crossing
+![crossing](https://user-images.githubusercontent.com/2930941/191261105-ef3267d9-5a6e-4ae9-bc5e-f7036b513277.png)
 | Variable      | Example   |
 |---------------|-----------|
 | hideAnimation | "fadeOut" |
 | showAnimation | "fadeIn"  |
 ### default
+![default](https://user-images.githubusercontent.com/2930941/191261269-a7a2e3b3-93d5-452a-92cf-c42b3c3efbc6.png)
 | Variable      | Example         |
 |---------------|-----------------|
 | hideAnimation | "fadeOut"       |
 | showAnimation | "bounceInRight" |
 ### tarkov
+![tarkov](https://user-images.githubusercontent.com/2930941/191259446-bfada9f3-fb70-4f4b-a6c5-555bc26d79a1.png)
 | Variable      | Example |
 |---------------|---------|
 | hideAnimation | ""      |
 | showAnimation | ""      |
 ### ticker
+![ticker](https://user-images.githubusercontent.com/2930941/191261678-2db9208d-a396-4734-b8ae-5e25ca5c6cf8.png)
 | Variable      | Example         |
 |---------------|-----------------|
 | hideAnimation | "bounceOutLeft" |
