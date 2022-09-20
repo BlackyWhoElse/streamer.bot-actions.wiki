@@ -41,7 +41,7 @@ TlM0RR+LCAAAAAAABACdVV1zojoYvt+Z/Q8erw8OAn6wd0orq916qlWQHnsRklekBsLhQ0t3+t9PAnUF
 
 # 🎨 Customize
 
-### **Settings**
+## **Settings**
 
 A settings object can be found in index.html. This can be used to alter animations and core settings.
 
@@ -72,7 +72,7 @@ var settings = {
 ```
 
 | Variable        | Default                       | Description                                                                                                                |
-| --------------- | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+|-----------------|-------------------------------|----------------------------------------------------------------------------------------------------------------------------|
 | websocketURL    | ws://localhost:8080/          | The url to your streamer.bot instance. If you run streamer bot out of the box on the same pc you dont have to change that. |
 | debug           | false                         | This is for styling and debuging only. if true it will endlessly add a message to your chat overlay.                       |
 | theme           | default                       | This sets which theme your chat widget will use. Select an existing theme or create your own.                              |
@@ -83,13 +83,13 @@ var settings = {
 | hideAnimation   | fadeOut                       | Animation name to hide a message                                                                                           |
 | showAnimation   | bounceInLeft                  | Animation name to show a message                                                                                           |
 
-### **CSS**
+## **CSS**
 You can change the appearance of this widget via the '**Custom CSS**' Field inside the '**Browser Source**'. Just copy and paste this CSS there and make your adjustment.
 
 For an easier time customizing your widget open index.html inside a browser and press F12 to open up the Developer console.
 
 
-#### Default Example
+### Default Example
 ```css
 :root {
     /** Left: row Right: row-reverse */
@@ -111,8 +111,8 @@ For an easier time customizing your widget open index.html inside a browser and 
 }
 ```
 
-### Message Template
-#### Default Example
+## Chat Themes
+### Default Example
 ![Message Example](https://i.imgur.com/lxdTTeF.png)
 
 Inside the the theme folder you can find the template.hmtl.  
@@ -151,7 +151,7 @@ If you want to customise your template you can use the following variables insid
 
 
 | Variable         | Example                                                | Platform | Description                                                                           |
-| ---------------- | ------------------------------------------------------ | -------- | ------------------------------------------------------------------------------------- |
+|------------------|--------------------------------------------------------|----------|---------------------------------------------------------------------------------------|
 | avatar           | <img src="..."\>                                       | General  | Userprofile image 300x300                                                             |
 | classes          | msg animate__animated subscriber                       | Twitch   | Classes used by message wrapper                                                       |
 | classes          | msg animate__animated owner moderator sponsor verified | Youtube  | Classes used by message wrapper                                                       |
@@ -163,3 +163,47 @@ If you want to customise your template you can use the following variables insid
 | role             | 4                                                      | General  | Role of the user provided by Streamer.bot                                             |
 | userId           | 27638012                                               | General  | User id provided by twitch/Youtube                                                    |
 | time             | 19:36                                                  | General  | Time when the message was send                                                        |
+
+## Themes
+Here is a list of themes that can be usesd out of the box. You can use the default settings inside index.html but we recomend some changes depending on the theme.
+### box
+| Variable      | Example |
+|---------------|---------|
+| hideAnimation | ""      |
+| showAnimation | ""      |
+### bubble
+| Variable      | Example         |
+|---------------|-----------------|
+| hideAnimation | "bounceOutLeft" |
+| showAnimation | "bounceInLeft"  |
+### bubble_ticker
+| Variable      | Example         |
+|---------------|-----------------|
+| hideAnimation | "bounceOutLeft" |
+| showAnimation | "bounceInRight" |
+### clean
+| Variable      | Example |
+|---------------|---------|
+| hideAnimation | ""      |
+| showAnimation | ""      |
+### crossing
+| Variable      | Example   |
+|---------------|-----------|
+| hideAnimation | "fadeOut" |
+| showAnimation | "fadeIn"  |
+### default
+| Variable      | Example         |
+|---------------|-----------------|
+| hideAnimation | "fadeOut"       |
+| showAnimation | "bounceInRight" |
+### tarkov
+| Variable      | Example |
+|---------------|---------|
+| hideAnimation | ""      |
+| showAnimation | ""      |
+### ticker
+| Variable      | Example         |
+|---------------|-----------------|
+| hideAnimation | "bounceOutLeft" |
+| showAnimation | "bounceInRight" |
+
