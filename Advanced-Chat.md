@@ -175,7 +175,7 @@ Here is a list of themes that can be used out of the box. You can use the defaul
 | hideAnimation | ""      |
 | showAnimation | ""      |
 ### bubble
-![bubble](https://user-images.githubusercontent.com/2930941/191260033-0234d5be-7363-4671-ba27-aec6bba54a7a.png)
+![bubble](https://user-images.githubusercontent.com/2930941/191262885-b3932064-cb7a-4b51-9bb9-1adb2d8015ac.png)
 | Variable      | Example         |
 |---------------|-----------------|
 | hideAnimation | "bounceOutLeft" |
