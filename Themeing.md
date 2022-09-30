@@ -11,9 +11,15 @@ var settings = {
     "template": "{{theme_name}}",
 ```
 
-### Folder structure
+### Alter an existing theme
+CSS variables
+
+
+### Creating your own theme
+Duplicate a theme that comes close to what you want. After that alter CSS and/or the template.
+Check out the full list of all variables on the wiki.
+
 {{theme_name}}
 > template.html  
 > css  
 >> styles.css    
-### Create your own theme
