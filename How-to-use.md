@@ -1,6 +1,6 @@
 ## Download
-Release
-Development
+Release  
+Development  
 
 ## Streamer.Bot
 - Import if given all the necessary actions via the string inside the streamer.bot file 
