@@ -27,5 +27,4 @@ Please be so kind and give me credit or let me know if you implement these overl
 | ![p0mz0r](https://static-cdn.jtvnw.net/jtv_user_pictures/750b5b4c-26fb-4ac2-a013-2bd7ef00af92-profile_image-70x70.png) <br> [p0mz0r](https://www.twitch.tv/p0mz0r) | Predictions | |
 
 
-
 This Project is under active maintenance so star or watch this project to be notified if I'm uploading new stuff.
