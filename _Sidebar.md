@@ -1,5 +1,5 @@
 ## [Home](https://github.com/BlackyWhoElse/streamer.bot-actions/wiki)    
-> How to use  
+> [How to use](https://github.com/BlackyWhoElse/streamer.bot-actions/wiki/How-to-use)    
 > [Themeing](https://github.com/BlackyWhoElse/streamer.bot-actions/wiki/Develop-themes-for-a-Widget)  
 ## Widgets  
 > [Chat Box](https://github.com/BlackyWhoElse/streamer.bot-actions/tree/main/widget/chat#readme)  
