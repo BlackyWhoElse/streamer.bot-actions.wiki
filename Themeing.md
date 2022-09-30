@@ -1,5 +1,3 @@
-> ⚠ This is a work in progress and is not implemented in any release yet ⚠
-
 ## What are themes?
 In every widget, you will find a theme folder with a default theme.
 Duplicate the folder and rename it to your {{theme_name}}
