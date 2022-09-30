@@ -1,5 +1,6 @@
-## [Home](https://github.com/BlackyWhoElse/streamer.bot-actions/wiki)  
-## [Themeing](https://github.com/BlackyWhoElse/streamer.bot-actions/wiki/Develop-themes-for-a-Widget)  
+## [Home](https://github.com/BlackyWhoElse/streamer.bot-actions/wiki)    
+> How to use  
+> [Themeing](https://github.com/BlackyWhoElse/streamer.bot-actions/wiki/Develop-themes-for-a-Widget)  
 ## Widgets  
 > [Chat Box](https://github.com/BlackyWhoElse/streamer.bot-actions/tree/main/widget/chat)  
 > [Countdown](https://github.com/BlackyWhoElse/streamer.bot-actions/tree/main/widget/countdown)  
