@@ -16,5 +16,13 @@
 # Terms of use
 Please be so kind and give me credit or let me know if you implement these overlays or widgets.
 
+### Streamers who are using these widgets
+
+![LiveDoEdu](https://static-cdn.jtvnw.net/jtv_user_pictures/1aa2a38b-00e5-420a-9d9b-d405c0d81616-profile_image-70x70.png)
+LiveDoEdu
+| Streamer  | Widgets | Comment |
+| ------------- | ------------- |------------- |
+| ![LiveDoEdu](https://static-cdn.jtvnw.net/jtv_user_pictures/1aa2a38b-00e5-420a-9d9b-d405c0d81616-profile_image-70x70.png) <br> LiveDoEdu | Chat,Streamlabels  | |
+
+
 This Project is under active maintenance so star or watch this project to be notified if I'm uploading new stuff.
-I hope you find that stuff useful.
