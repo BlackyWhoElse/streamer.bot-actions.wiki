@@ -2,7 +2,8 @@
 Release  
 Development  
 
-## Streamer.Bot
+## [Streamer.Bot](https://streamer.bot/api/releases/streamer.bot/latest/download)
+> All widgets are based on Streamer.Bot - make sure to be up to date!
 - Import if given all the necessary actions via the string inside the streamer.bot file 
 - Make sure that the WebSocket Server is started with the port 8080
     - If that is not possible you can alter ports inside the settings array
